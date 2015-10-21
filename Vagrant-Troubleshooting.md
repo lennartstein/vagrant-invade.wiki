@@ -1,4 +1,3 @@
-# Vagrant Troubleshooting
 From time to time Vagrant will beat you right into your face. Sometimes there are weird behaviors or random errors and issues. Here are some of the typical issues and their certainly reasons:
 
 ### Vagrant
